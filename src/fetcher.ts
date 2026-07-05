@@ -8,7 +8,7 @@ const MAX_REDIRECTS = 5;
 // Injected at build time by tsup; falls back for dev/test runs.
 declare const __PKG_VERSION__: string | undefined;
 const VERSION = typeof __PKG_VERSION__ === "string" ? __PKG_VERSION__ : "dev";
-const USER_AGENT = `answer-audit/${VERSION} (+https://github.com/arthurcarlson/answer-audit)`;
+const USER_AGENT = `answer-audit/${VERSION} (+https://github.com/arthurcarlsonn/answer-audit)`;
 
 export function normalizeUrl(input: string): string {
   let url = input.trim();

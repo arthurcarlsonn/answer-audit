@@ -46,7 +46,7 @@
   "author": "Arthur Carlson (https://linkedin.com/in/arthurcarlsonn)",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/arthurcarlson/answer-audit.git"
+    "url": "git+https://github.com/arthurcarlsonn/answer-audit.git"
   },
   "dependencies": {
     "cheerio": "^1.0.0",
