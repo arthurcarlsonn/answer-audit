@@ -1,10 +1,10 @@
 import { readFileSync } from "node:fs";
-import { join } from "node:path";
 import * as cheerio from "cheerio";
 import type { PageContext } from "../../src/types.js";
 
 export function fixture(name: string): string {
-  return readFileSync(join(import.meta.dirname, "..", "fixtures", name), "utf8");
+  // new URL instead of import.meta.dirname: the latter needs Node 20.11+.
+  return readFileSync(new URL(`../fixtures/${name}`, import.meta.url), "utf8");
 }
 
 export function makeCtx(html: string, over: Partial<PageContext> = {}): PageContext {
