@@ -1,0 +1,64 @@
+{
+  "name": "answer-audit",
+  "version": "1.0.0",
+  "description": "Grade how ready a website is to be found, parsed, and cited by AI answer engines (ChatGPT, Perplexity, Gemini, Claude). 0-100 score with prioritized fixes.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "bin": {
+    "answer-audit": "dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "gen:checks": "node scripts/gen-checks-table.mjs",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "keywords": [
+    "aeo",
+    "geo",
+    "llms.txt",
+    "seo",
+    "ai",
+    "audit",
+    "chatgpt",
+    "perplexity",
+    "answer-engine",
+    "structured-data",
+    "cli"
+  ],
+  "author": "Arthur Carlson (https://linkedin.com/in/arthurcarlsonn)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/arthurcarlson/answer-audit.git"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "commander": "^12.1.0",
+    "picocolors": "^1.1.1",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "prettier": "^3.4.2",
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}
