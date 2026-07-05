@@ -1,0 +1,55 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`renderJson > matches the JSON output spec (snapshot) 1`] = `
+"{
+  "url": "glowlab.example",
+  "finalUrl": "https://glowlab.example/",
+  "fetchedAt": "2026-07-04T12:00:00.000Z",
+  "score": 72,
+  "grade": "C",
+  "categories": [
+    {
+      "id": "crawler-access",
+      "label": "AI Crawler Access",
+      "score": 21,
+      "max": 30
+    },
+    {
+      "id": "structured-data",
+      "label": "Structured Data",
+      "score": 18,
+      "max": 25
+    },
+    {
+      "id": "extractability",
+      "label": "Content Extractability",
+      "score": 20,
+      "max": 25
+    },
+    {
+      "id": "answerability",
+      "label": "Answerability & Trust",
+      "score": 13,
+      "max": 20
+    }
+  ],
+  "checks": [
+    {
+      "id": "A2",
+      "category": "crawler-access",
+      "status": "fail",
+      "message": "GPTBot is blocked in robots.txt",
+      "fix": "Allow GPTBot in robots.txt"
+    },
+    {
+      "id": "C1",
+      "category": "extractability",
+      "status": "pass",
+      "message": "Title tag present and well-sized"
+    }
+  ],
+  "topFixes": [
+    "Allow GPTBot in robots.txt"
+  ]
+}"
+`;
