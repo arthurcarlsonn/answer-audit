@@ -7,7 +7,7 @@ export default defineConfig({
   define: { __PKG_VERSION__: JSON.stringify(pkg.version) },
   entry: ["src/index.ts", "src/cli.ts"],
   format: ["esm"],
-  target: "node18",
+  target: "node20",
   platform: "node",
   dts: true,
   clean: true,

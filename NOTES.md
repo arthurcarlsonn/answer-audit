@@ -29,3 +29,7 @@ Assumptions made while building, per the operating rules.
 2. `npm login && npm publish`.
 3. Record `docs/demo.gif` (vhs or terminalizer).
 4. Launch posts.
+
+## Post-v1 deviation
+
+- **Node floor raised from 18 to 20** (engines, CI matrix, tsup target). cheerio 1.x pulls in undici, which references the `File` global that only exists from Node 20; CI on Node 18 failed at import time. Node 18 has been end-of-life since April 2025, so the PRD's ">= 18" is not worth a dependency downgrade.
